@@ -31,6 +31,7 @@ const Country = () => {
 
   }
  const filterCountries= countries.filter((country)=>searchCountry(country) && filterRegion(country))
+ console.log("dsad", filterCountries)
   return (
     <section className="country-section">
       <SearchFilter {...{search,setSearch,filter,setFilter, countries,setCountries}}/>

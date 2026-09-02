@@ -22,7 +22,7 @@ const Headers = () => {
           {/* Logo */}
           <div className="logo">
             <NavLink to="/" onClick={closeMenu}>
-              <span>Explore</span> X
+              <span>Explore</span> Countries
             </NavLink>
           </div>
 
